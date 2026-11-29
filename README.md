@@ -4,7 +4,7 @@ Turn [Goose](https://github.com/aardappel/goose) source comments into a
 Markdown API reference with names, signatures, examples, and source links.
 Run the examples as tests so readers can trust the code they copy.
 
-**[API reference](API.md)** · [Pre-migration release: v0.2.0](https://github.com/sstadick/goose-doc/releases/tag/v0.2.0)
+**[Usage guide](https://sstadick.github.io/gooseverse/goose-doc/) · [API reference](https://sstadick.github.io/gooseverse/goose-doc/api/)** · [Pre-migration release: v0.2.0](https://github.com/sstadick/goose-doc/releases/tag/v0.2.0)
 
 Generating documentation requires Goose. Running examples also requires
 Python 3; native builds need GCC or Clang.
