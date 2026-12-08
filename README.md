@@ -171,7 +171,7 @@ your library. Run `goose check` separately. See `--help` for all CLI options.
 ## Contributing
 
 CI and local maintenance checks use Goose revision
-[`1838de45b8823cac6c3e02a431f0134012212d39`](https://github.com/aardappel/goose/commit/1838de45b8823cac6c3e02a431f0134012212d39),
+[`052dc6ff8d749decc0346ee1bb73dc2772385115`](https://github.com/aardappel/goose/commit/052dc6ff8d749decc0346ee1bb73dc2772385115),
 built with `-DCMAKE_BUILD_TYPE=Debug -DGOOSE_BUILTIN_LIBS=`.
 
 From this checkout, with that Goose on `PATH` and `GOOSE` unset or pointing
